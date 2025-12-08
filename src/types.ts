@@ -243,9 +243,7 @@ export type ViewType =
   | "calendar"
   | "calendario"
   | "donna"
-  | "ai-agents"
-  | "acervo"
-  | "acervo-pje";
+  | "ai-agents";
 
 export interface DocumentoPJe {
   id: string;
